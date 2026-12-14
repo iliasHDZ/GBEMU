@@ -1,0 +1,6 @@
+*.gb
+*.bin
+*.asm
+build
+.cache
+.vscode
